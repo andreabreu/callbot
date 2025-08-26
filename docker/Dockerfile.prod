@@ -1,0 +1,18 @@
+FROM python:3.12-slim
+
+WORKDIR /app
+
+COPY requirements.txt ./
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY . .
+
+# Variável de ambiente para produção
+ENV PYTHONUNBUFFERED=1
+ENV PUBLIC_BASE_URL=https://call.aedigital.solutions/
+
+# Expor porta padrão FastAPI
+EXPOSE 8000
+
+# Comando para rodar o servidor
+CMD ["python", "-m", "src.server.main"] 
