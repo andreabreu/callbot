@@ -3,7 +3,7 @@
 ## 🎯 Objetivos do Sistema
 
 ### Funcionalidades Principais
-1. **Recepção de Chamadas**: Capturar chamadas no número +55 11 982149143
+1. **Recepção de Chamadas**: Capturar chamadas no número configurado
 2. **Processamento de Áudio**: Converter fala em texto (Speech-to-Text)
 3. **IA Conversacional**: Gerar respostas contextuais e empáticas
 4. **Síntese de Voz**: Converter texto em áudio natural (Text-to-Speech)

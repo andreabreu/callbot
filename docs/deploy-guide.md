@@ -48,7 +48,7 @@ DATABASE_URL=sqlite:///./psico.db
 TWILIO_ACCOUNT_SID=your_twilio_account_sid
 TWILIO_AUTH_TOKEN=your_twilio_auth_token
 TWILIO_PHONE_NUMBER=+5511999999999
-TARGET_PHONE_NUMBER=+5511982149143
+TARGET_PHONE_NUMBER=+5511999999999
 
 # ===== OPENAI =====
 OPENAI_API_KEY=your_openai_api_key
@@ -112,7 +112,7 @@ curl http://localhost:8000/health
 # Testar endpoint de chamada
 curl -X POST http://localhost:8000/api/call/incoming \
   -H "Content-Type: application/x-www-form-urlencoded" \
-  -d "CallSid=test&From=+5511982149143&To=+5511999999999"
+  -d "CallSid=test&From=+5511999999999&To=+5511999999999"
 ```
 
 ## ☁️ Deploy em Produção
@@ -170,7 +170,7 @@ DATABASE_URL=postgresql://psico:password@localhost/psico_prod
 TWILIO_ACCOUNT_SID=your_twilio_account_sid
 TWILIO_AUTH_TOKEN=your_twilio_auth_token
 TWILIO_PHONE_NUMBER=+5511999999999
-TARGET_PHONE_NUMBER=+5511982149143
+TARGET_PHONE_NUMBER=+5511999999999
 
 # ===== OPENAI =====
 OPENAI_API_KEY=your_openai_api_key
@@ -567,7 +567,7 @@ docker-compose exec app python -c "import os; print('TWILIO_SID:', os.getenv('TW
 # Testar webhook
 curl -X POST https://your-domain.com/api/call/incoming \
   -H "Content-Type: application/x-www-form-urlencoded" \
-  -d "CallSid=test&From=+5511982149143"
+  -d "CallSid=test&From=+5511999999999"
 ```
 
 ### Comandos Úteis

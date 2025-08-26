@@ -36,7 +36,7 @@ Edite o arquivo `.env` com suas credenciais:
 TWILIO_ACCOUNT_SID=AC1234567890abcdef
 TWILIO_AUTH_TOKEN=your_auth_token
 TWILIO_PHONE_NUMBER=+5511999999999
-TARGET_PHONE_NUMBER=+5511982149143
+TARGET_PHONE_NUMBER=+5511999999999
 
 # OpenAI (obtenha em https://platform.openai.com/)
 OPENAI_API_KEY=sk-1234567890abcdef
@@ -70,7 +70,7 @@ curl http://localhost:8000/health
 # Teste o endpoint de chamada
 curl -X POST http://localhost:8000/api/call/incoming \
   -H "Content-Type: application/x-www-form-urlencoded" \
-  -d "CallSid=test&From=+5511982149143&To=+5511999999999"
+  -d "CallSid=test&From=+5511999999999&To=+5511999999999"
 ```
 
 ### Teste Real
@@ -176,7 +176,7 @@ except Exception as e:
 
 ## 🎯 Objetivos do Sistema
 
-- ✅ **Recepção de chamadas** no número +55 11 982149143
+- ✅ **Recepção de chamadas** no número configurado
 - ✅ **IA conversacional** como "ombro amigo"
 - ✅ **Processamento de áudio** (STT/TTS)
 - ✅ **Gestão de contexto** das conversas

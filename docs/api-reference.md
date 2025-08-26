@@ -34,7 +34,7 @@ Content-Type: application/x-www-form-urlencoded
 
 {
   "CallSid": "CA1234567890",
-  "From": "+5511982149143",
+  "From": "+5511999999999",
   "To": "+5511999999999",
   "CallStatus": "ringing"
 }
@@ -89,7 +89,7 @@ POST /api/conversation/start
 Content-Type: application/json
 
 {
-  "phone_number": "+5511982149143",
+  "phone_number": "+5511999999999",
   "personality": "ombro_amigo"
 }
 ```
@@ -250,7 +250,7 @@ Authorization: Bearer <token>
 **Resposta:**
 ```json
 {
-  "phone_number": "+5511982149143",
+  "phone_number": "+5511999999999",
   "total_conversations": 5,
   "total_duration_hours": 2.5,
   "average_sentiment": 0.1,
@@ -368,7 +368,7 @@ Authorization: Bearer <token>
 
 {
   "conversation_id": "conv_1234567890",
-  "phone_number": "+5511982149143",
+  "phone_number": "+5511999999999",
   "risk_level": "high"
 }
 ```
@@ -411,7 +411,7 @@ X-Webhook-Signature: <signature>
   "event": "call.started",
   "data": {
     "conversation_id": "conv_1234567890",
-    "phone_number": "+5511982149143",
+    "phone_number": "+5511999999999",
     "timestamp": "2024-01-15T10:30:00Z"
   }
 }
@@ -433,7 +433,7 @@ X-Webhook-Signature: <signature>
 curl -X POST "http://localhost:8000/api/conversation/start" \
   -H "Content-Type: application/json" \
   -d '{
-    "phone_number": "+5511982149143",
+    "phone_number": "+5511999999999",
     "personality": "ombro_amigo"
   }'
 
@@ -459,7 +459,7 @@ headers = {"Authorization": "Bearer your_token"}
 response = requests.post(
     f"{base_url}/api/conversation/start",
     json={
-        "phone_number": "+5511982149143",
+        "phone_number": "+5511999999999",
         "personality": "ombro_amigo"
     },
     headers=headers

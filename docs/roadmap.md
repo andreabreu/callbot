@@ -2,7 +2,7 @@
 
 ## 🎯 Visão Geral
 
-Este roadmap detalha o plano de desenvolvimento do sistema Psico, um servidor Python que conecta com telefone (+55 11 982149143) e oferece uma IA conversacional como "ombro amigo" para apoio emocional.
+Este roadmap detalha o plano de desenvolvimento do sistema CallBot, um servidor Python que oferece uma IA conversacional como "ombro amigo" para apoio emocional através de chamadas telefônicas.
 
 ## 📅 Cronograma Geral
 
